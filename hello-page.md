@@ -8,3 +8,8 @@ All of this is written in markdown.
 1. item1 (one period creates ordered list)
 1. item2
 10. item3
+
+``` c++
+int main(void){
+}
+```
